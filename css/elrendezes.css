@@ -1,0 +1,50 @@
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: "h h h"
+        "ar ar as"
+        "t t t"
+        "m m m"
+        "f f f";
+    margin: auto;
+    max-width: 1000px;
+}
+
+header {
+    grid-area: h;
+}
+
+aside{
+    grid-area: as;
+}
+
+article {
+    grid-area: ar;
+}
+
+.tarolo {
+    grid-area: t;
+}
+
+.motto {
+    grid-area: m;
+}
+
+
+footer {
+    grid-area: f;
+}
+
+
+
+
+@media screen and (max-width:600px) {
+    main {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas: "h"
+            "as"
+            "ar"
+            "f";
+    }
+}
