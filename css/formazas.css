@@ -38,10 +38,17 @@ aside {
     border-radius: 5px;
     padding: 20px;
     margin-bottom: 10px;
+    text-align: center;
+}
+
+.motto p {
+    font-size: 30px;
+    font-weight: bold;
 }
 
 footer {
     background-color: rgb(128, 184, 128);
     border-radius: 5px;
     padding: 20px;
+    text-align: center;
 }
