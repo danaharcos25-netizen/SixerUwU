@@ -1,0 +1,21 @@
+nav{
+    background-color: rgb(78, 114, 24);
+    margin-bottom: 10px;
+    border-radius: 5px;
+    text-align: center;
+
+}
+
+nav ul{
+    list-style-type: none;
+}
+
+nav li{
+    display: inline;
+}
+
+nav li a{
+    padding: 15px;
+    text-decoration: none;
+    color: whitesmoke;
+}
