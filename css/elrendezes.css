@@ -51,8 +51,16 @@ footer {
         display: grid;
         grid-template-columns: 1fr;
         grid-template-areas: "h"
-            "as"
+            "n"
             "ar"
+            "as"
+            "t"
+            "m"
             "f";
+    }
+
+    .tarolo {
+        display: grid;
+        grid-template-columns: 1fr;
     }
 }
