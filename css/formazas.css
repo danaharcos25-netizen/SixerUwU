@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+}
+
+header {
+    background-color: rgb(113, 218, 113);
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+h1 {
+    text-align: center;
+}
+
+article {
+    background-color: rgb(128, 184, 128);
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+aside {
+    border: solid black 1px;
+    border-radius: 5px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+.tarolo div {
+    background-color: rgb(128, 184, 128);
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+.motto {
+    background-color: rgb(128, 184, 128);
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: rgb(128, 184, 128);
+    border-radius: 5px;
+    padding: 20px;
+}
