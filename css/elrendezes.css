@@ -2,6 +2,7 @@ main {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-areas: "h h h"
+        "n n n"
         "ar ar as"
         "t t t"
         "m m m"
@@ -14,16 +15,16 @@ header {
     grid-area: h;
 }
 
+nav {
+    grid-area: n;
+}
+
 aside{
     grid-area: as;
 }
 
 article {
     grid-area: ar;
-}
-
-.tarolo {
-    grid-area: t;
 }
 
 .motto {
@@ -33,6 +34,13 @@ article {
 
 footer {
     grid-area: f;
+}
+
+.tarolo {
+    grid-area: t;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
 }
 
 
