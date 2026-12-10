@@ -1,8 +1,20 @@
 kezdő oldal szövege:
 
-Nagy cím  (minden oldal): Az élelmiszer ipar környezeti hatásai
+Nagy cím  (minden oldal): Az élelmiszeripar környezeti hatásai
 
 kis cím(ez az oldal): Miről is beszélünk?
 
-Az élelmiszer ipar életünk egyik legfontosabb szerepében helyezkedik el, és az egyik legfontosabb iparág, mivel egy alapvető szükséglet ellátását segíti elő és látja el. Ezek a termékek egy nagyon hosszú utat tesznek meg, míg végül eljutnak asztalunkig. Az étel minden egyes folyamata nagyon magas környezeti terheléssel és energiával jár. A oldal ezekre a környezetre kifejtett hatásokra derít fényt.
+Az élelmiszeripar életünk egyik legfontosabb szerepében helyezkedik el, és az egyik legfontosabb iparág, mivel egy alapvető szükséglet ellátását segíti elő és látja el. Ezek a termékek egy nagyon hosszú utat tesznek meg, míg végül eljutnak asztalunkig. Az étel minden egyes folyamata nagyon magas környezeti terheléssel és energiával jár. A oldal ezekre a környezetre kifejtett hatásokra derít fényt.
+
+Környezeti hatások (kezdő oldalon):
+
+itt betekintést nyerünk az élelmiszeripar legfontosabb környezeti problémáiba, és közelebbről megismerjük őket.
+
+Társadalmi problémák:
+
+Ez a téma nem a környezetről, hanem a társadalom élelmiszer iparban dolgozó embereiről, problémáikról és néhány megoldásról ír.
+
+Tudatos vásárlás:
+
+Ez a pont az olyanoknak szól, akik gyakran vásárolnak be a hétköznapokban, és tippeket, változtatási tanácsokat ad az olvasónknak.
 
